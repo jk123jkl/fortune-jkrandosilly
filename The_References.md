@@ -177,7 +177,7 @@ Most known for [this Gianni voiceover]().
 
 This comes from Dr. Ivo "Eggman" Robotnik from the Adventure of Sonic the Hedgehog cartoon series.
 
-Originally he says "Snooping as usual I see?". But
+The line he says "Snooping as usual I see?". Robotnik's VA kinda connects the end of "Snooping" and as together, leading to "Snoo PINGAS".
 
 ## 21.
 
@@ -189,7 +189,7 @@ Originally he says "Snooping as usual I see?". But
 
 [ref](https://www.youtube.com/watch?v=Hv6RbEOlqRo)
 
-From this Youtube video "Moonbase Alpha provides a realistic simulation of life on a natural satellite". At some points the tts from the astronauts uttered the famous american football coach's name multiple times.
+From this Youtube video "Moonbase Alpha provides a realistic simulation of life on a natural satellite". The tts astronauts uttered the famous american football coach's name multiple times.
 
 aeiou
 
@@ -885,7 +885,7 @@ A BRUNO POWROZNIK CLASSIC
 >
 >You'll gonna turn into a GOOMBA
 
-The messages Cptn Lou gives when advertising The Super Mario Supershow
+The messages by Cptn Lou from The Super Mario Supershow
 
 ## 107.
 
@@ -915,8 +915,6 @@ You see the joke here right
 
 AD BREAKS
 
-ON TV
-
 ## 111.
 
 >This is:
@@ -929,7 +927,7 @@ ON TV
 >
 >AND FRANKIE
 
-OH SHIT!
+[OH SHIT!](https://www.mobygames.com/game/19497/oh-shit/)
 
 ## 112.
 
@@ -940,6 +938,8 @@ Try decode it with rot13
 ## 113.
 
 >HOT MEN EATING BEANS
+
+A fecalfunny production
 
 ## 114.
 
@@ -965,7 +965,7 @@ something happened
 >
 >TIME!!!
 
-Welcome to Mr. Ant Tenna's fun and exciting show!
+The Mr. Ant Tenna's TV Time special program
 
 From Deltarune Ch3
 
@@ -1025,6 +1025,8 @@ FISH
 
 >fuuuuuck! i hate it
 
+fuuuuuck! i hate it
+
 ## 126.
 
 >AN OLD RIVAL
@@ -1057,9 +1059,9 @@ person: oh my god
 >
 >to be his friend
 
-The 1997 windows(originaly going to be amiga) platformer game made famous around Apr 2026.
+The 1997 windows(originaly going to be on the amiga) platformer game Moon Child. Made famous around May 2026.
 
-This is from the amiga prototype.
+This is from the theme of the amiga version.
 
 Both of it's theme bangs btw.
 
@@ -1095,6 +1097,10 @@ See before.
 
 >The quiet sadness of Tux the penguin
 
+Making fun of the "The quiet sadness" essay title.
+
+(I would link the original video here but the creator is now a SA offender(wrote this quote before the allegation hit). In order to not promote this guy I'm not going to do that.)
+
 ## 134.
 
 >Tonight!
@@ -1115,9 +1121,9 @@ I WAS MONEY SMART
 
 >And The Tiger Poster
 
-From zoobooks commercial
+From the [zoobooks commercial](https://www.youtube.com/watch?v=S8EvnM2XUTI)
 
-And a toaster
+[And a toaster](https://www.youtube.com/watch?v=liXHVceGXfc)
 
 ## 137.
 
@@ -1131,7 +1137,7 @@ And a toaster
 
 Robotnik the cereal collector.
 
-From this YTP
+From [this YTP](https://www.youtube.com/watch?v=u_im-zOxZ1U)
 
 ## 138.
 
@@ -1146,6 +1152,8 @@ YTP "No one needs foundation repair"
 >would you make me a sandwich?
 
 No Carlton.
+
+()
 
 ## 140.
 
@@ -1165,7 +1173,7 @@ Will's funeral speech in the YTP "The Fesh Pince of Blair"
 
 Thanks Luigi.
 
-From a Mario Sex ed parody video. Mario sounds like himself but Luigi... he's just a man.
+From a Mario Sex ed parody video. Mario sounds like himself but Luigi... he's just a guy.
 
 ## 142.
 
@@ -1304,6 +1312,8 @@ COME ON IT'S TIME LET'S GO DO THE MARIO
 >
 >HERMIT PURPLE!!!!!!
 
+Eng dub Old Joseph Jostar JoJo Part 3 line
+
 ## 156.
 
 >crush my cock with a rock i must
@@ -1407,7 +1417,7 @@ and then add 66 2/3 per cents, I got 141 2/3 chance of winning at Sacrifice.
 >
 >Senior Joe? the numbers don't lie, and they spell disaster for you at Sacrifice.
 
-Scott Steiner doing some math in a promo.
+Scott Steiner math promo.
 
 ## 171.
 
@@ -1443,7 +1453,7 @@ from the PS1 game "Pepsiman"
 >
 >AND I"M GOING TO THROW MY SHIT AT YOU
 
-Conker's Bad Furday's Great Mighty Poo is here.
+The Great Mighty Poo from Conker's Bad Furday
 
 ## 176.
 
@@ -1475,6 +1485,12 @@ A Vsauce Joey bit
 
 >jordan
 
+The white boy with soul.
+
+Ketchup lover.
+
+Always 1st in Mario Party.
+
 ## 181.
 
 >I WOKE UP WITH A BONER
@@ -1497,6 +1513,8 @@ A Vsauce Joey bit
 
 >My name's not Shane kid
 
+From "The Town With No Name" for the amiga cd32.
+
 ## 185.
 
 >Are you sure
@@ -1512,6 +1530,8 @@ A Vsauce Joey bit
 ## 187.
 
 >erectin' a dispenser!
+
+Engineer TF2
 
 ## 188.
 
@@ -1533,6 +1553,8 @@ A Vsauce Joey bit
 
 What is your green???
 
+My name is green
+
 ## 192.
 
 >Meet n' Fuck Kingdom Steve!
@@ -1549,7 +1571,7 @@ Meet n' HUH????????????
 
 >BOO!
 
-AAA
+AAAAAAAAAA
 
 ## 195.
 
@@ -1569,6 +1591,8 @@ AAA
 
 >pootis spensers here
 
+Heavy TF2
+
 ## 198.
 
 >PEGGLE 2!
@@ -1581,6 +1605,8 @@ and the crowd go mild
 >
 >(Formerly Chuck's)
 
+From the Simpsons.
+
 ## 200.
 
 >I have hired this dog to stare at you
@@ -1591,11 +1617,13 @@ and the crowd go mild
 
 >NO WAY! NO WAY! NO WAY! NO WAY! NO WAY! NO WAY! NO WAY! NO WAY! NO WAY!
 
+did you put the sonic 1 cartrige with your sonic and knuckle?
+
 ## 202.
 
 >GET BLUE SPHERES
 
-Sonic 3 Emerald minigame
+Sonic 3 Chaos Emerald minigame
 
 ## 203.
 
@@ -1603,19 +1631,27 @@ Sonic 3 Emerald minigame
 >
 >First time buster
 
+care to explain?
+
+no.
+
 ## 204.
 
 >I'm a chuckster!
 
 Proceeds to chuck you into the void.
 
-(It's a set of Piantas in Super Mario Sunshine. They're usually in the )
+(It's a group Piantas in Super Mario Sunshine.)
 
 ## 205.
 
 >War
 >
 >War never change
+
+Aparently this line is from Fallout New Vegas.
+
+I did play the beginning and I didn't know that.
 
 ## 206.
 
@@ -1635,6 +1671,8 @@ This one was on the 666th line.
 >
 >Gringot's Steak House
 
+Crash Bandicoot 2, but caddicarusized.
+
 ## 209.
 
 >casting a spell that will make your head explode
@@ -1647,7 +1685,9 @@ This one was on the 666th line.
 
 >it's morbing time
 
-did you remember the 2022 sony picture marvel movie Morbius
+did you remember the 2022 sony picture marvel movie Morbius.
+
+did you remember jared leno morbius morb all over the place.
 
 ## 212.
 
@@ -1656,6 +1696,8 @@ did you remember the 2022 sony picture marvel movie Morbius
 >RONALDINHO SOCCER
 >
 >64
+
+A bootleg of "International Superstar Soccer 64". The title screen became a meme for a while.
 
 ## 213.
 
@@ -1711,7 +1753,7 @@ Thanks again Flowery Deltarune Ch.5
 >
 >and run a Bank making operation out of his Banks.
 
-Another Fesh Pince
+Another Fesh Pince moment.
 
 ## 221.
 
@@ -1737,7 +1779,8 @@ Play AA4 to find out.
 
 Oh
 
-You just summoned the wario apprantice
+You just summoned the wario appariton.
+
 
 ## 224.
 
@@ -1772,7 +1815,7 @@ GET THE FUCK OUT OF YOUR BED
 
 What a deal!
 
-A tiny ass mouse cosplay as a video game deals account on April Fools 2026.
+A tiny ass mouse cosplay as a video game deals account for her April Fools 2026 bit.
 
 ## 229.
 
@@ -1782,7 +1825,7 @@ Translation: Write it down
 
 It's Biddi Blas!
 
-(From Star Wars Galactic Racers)
+From Star Wars Galactic Racers
 
 ## 230.
 
@@ -1830,3 +1873,15 @@ This is what happens if you don't put your Lego Island Disc in your PC when boot
 [ref 2](https://youtu.be/ukU_YwHg3G8?t=3392)
 
 More vsauce joey in your butt
+
+## 233.
+
+> pee is stored in the balls
+
+## 234.
+
+>Despite everything,
+>
+>It's still you.
+
+Frisk can you stop staring at the mirror.
